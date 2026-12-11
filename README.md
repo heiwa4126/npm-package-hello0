@@ -92,4 +92,4 @@ npm i https://github.com/heiwa4126/npm-package-hello0/releases/download/v1.0.2/h
 npm i https://github.com/heiwa4126/npm-package-hello0/releases/latest/download/hello0.tgz
 ```
 
-`latest` の URL は同じまま内容が更新されるため、再現性を重視する場合はバージョン指定を使ってください。
+`latest`の URL は同じまま内容が更新されるため、再現性を重視する場合はバージョン指定を使ってください。
